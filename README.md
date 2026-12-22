@@ -13,16 +13,16 @@ For a fixed finite constraint language $\Gamma$ on a finite rational domain $D$,
 
 [Theorem 1.1](ImpDichotomy/Complexity/PaperMainTheorems.lean#L49 "theorem_1_1") classifies this problem by a finite rational span test. An endomorphism is [covered](ImpDichotomy/SpanCriterion.lean#L51 "Covered") if its image lies in a Taylor subdomain. Write $\nu_d(e)$ for all monomials of degree at most $d$ evaluated at the tuple of values of $e$. The criterion is
 
-$$
-\nu_d(\mathrm{id}_D) \in \operatorname{span}_{\mathbb Q}
+```math
+\nu_d(\mathrm{id}_D) \in \mathrm{span}_{\mathbb{Q}}
 \{\nu_d(e) \mid e \text{ is a covered endomorphism of } \Gamma\}.
-$$
+```
 
 If the test succeeds, ideal membership is in P. The proof also gives algorithms for bases of the evaluation and truncated ideal spaces and a spanning set of at most $\binom{n+d}{d}$ actual solutions. If the test fails, the problem is coNP-complete under polynomial-time many-one reductions at the same degree. Neither implication assumes P ≠ NP.
 
 ## One language, two degree bounds
 
-[Example.lean](Example.lean) applies the dichotomy to the same ternary relation on the domain $\{0,1,2\}$ at two degrees. The relation contains the six triples $000,011,101,110,022,202$.
+[Example.lean](Example.lean) applies the dichotomy to the same ternary relation on the domain $`\{0,1,2\}`$ at two degrees. The relation contains the six triples $000,011,101,110,022,202$.
 
 | Degree bound | Why the classification changes | Result |
 | --- | --- | --- |
