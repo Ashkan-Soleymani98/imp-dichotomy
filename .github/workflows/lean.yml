@@ -10,8 +10,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: lean-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: lean-${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   verify:
@@ -19,11 +19,26 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 360
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Check the root import covers the library
         run: python3 scripts/check_imports.py
+      - name: Check links to the formal statements
+        run: python3 scripts/check_links.py
+      - name: Cache compiled project modules
+        if: github.event_name != 'workflow_dispatch'
+        uses: actions/cache@v5
+        with:
+          # Lake checks the traces against the current sources. Omit the
+          # generated per-module setup files and all third-party packages.
+          path: |
+            .lake/build/lib/lean
+            .lake/build/ir
+            !.lake/build/ir/**/*.setup.json
+          key: lean-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json', 'lakefile.lean') }}-${{ hashFiles('ImpDichotomy.lean', 'ImpDichotomy/**/*.lean') }}
+          restore-keys: |
+            lean-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json', 'lakefile.lean') }}-
       - name: Build on the pinned toolchain
         uses: leanprover/lean-action@v1
         with:
@@ -36,3 +51,5 @@ jobs:
         run: lake env lean Audit.lean
       - name: Check the paper entry points
         run: lake env lean MainResults.lean
+      - name: Verify both branches of the worked example
+        run: lake env lean Example.lean

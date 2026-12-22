@@ -11,5 +11,9 @@ else
   lake_bin=lake
 fi
 
+python3 scripts/check_imports.py
+python3 scripts/check_links.py
 "$lake_bin" build
 "$lake_bin" env lean Audit.lean
+"$lake_bin" env lean MainResults.lean
+"$lake_bin" env lean Example.lean

@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Cite this repository for the Lean development and the manuscript for the mathematical results. Include the Git commit you used."
 title: "Lean formalization of A Dichotomy Theorem for CSP-Based Ideal Membership"
 type: software
+license: Apache-2.0
 authors:
   - given-names: Ashkan
     family-names: Soleymani

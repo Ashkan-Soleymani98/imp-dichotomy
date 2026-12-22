@@ -4,3 +4,4 @@
 .DS_Store
 /FORMALIZATION.md
 *.log
+__pycache__/
