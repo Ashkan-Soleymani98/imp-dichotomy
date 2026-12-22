@@ -1,6 +1,6 @@
 import ImpDichotomy.PartialAddition
 
-/-! # Appendix C.1: partial addition is Taylor exactly on subgroups -/
+/-! # Partial addition is Taylor exactly on subgroups (Supplement C.1) -/
 
 namespace ImpDichotomy.PartialAddition
 

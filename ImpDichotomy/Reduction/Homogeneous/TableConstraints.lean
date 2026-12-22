@@ -1,6 +1,6 @@
 import ImpDichotomy.Reduction.Homogeneous.MonomialTables
 
-/-! # Literal finite-numbered constraints over the fixed Appendix E language -/
+/-! # Literal finite-numbered constraints over the fixed Supplement E language -/
 
 namespace ImpDichotomy.Reduction.Homogeneous
 

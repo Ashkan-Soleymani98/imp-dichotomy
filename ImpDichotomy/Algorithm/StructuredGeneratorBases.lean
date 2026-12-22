@@ -2,7 +2,7 @@ import ImpDichotomy.Algorithm.NumericalGeneratorClosure
 import ImpDichotomy.Algebra.MaltsevGeneration
 import ImpDichotomy.Algebra.NearUnanimityGeneration
 
-/-! # Actual numerical basis outputs from the appendix representations
+/-! # Actual numerical basis outputs from the supplementary representations
 
 Given the stated actual generator/fork/projection witnesses, the executable
 closure and pruning loop returns independent original points with the

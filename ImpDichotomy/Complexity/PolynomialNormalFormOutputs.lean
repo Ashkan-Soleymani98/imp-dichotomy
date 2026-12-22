@@ -5,7 +5,7 @@ import ImpDichotomy.Complexity.TaylorCSPTractability
 
 /-! # Polynomial binary-time normal forms for the original ideal
 
-This supplies the algorithm stated after Corollary 7.2. Its output is the
+This implements normal forms as discussed in Sections 1.1 and 7. The output is the
 unique standard-monomial representative of every input polynomial, even
 when ideal membership fails. The fixed degree bound is retained.
 -/

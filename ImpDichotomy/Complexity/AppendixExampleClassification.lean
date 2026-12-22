@@ -2,7 +2,7 @@ import ImpDichotomy.Examples.RetractionDegree
 import ImpDichotomy.Examples.LargerTaylorCover
 import ImpDichotomy.Complexity.UnconditionalPolynomialOutputs
 
-/-! # Computational positive cases of Appendices C and D
+/-! # Computational positive cases of Supplements C and D
 
 The existing example modules prove the literal thresholds and hardness
 statements. These theorems supply the actual binary positive algorithms,

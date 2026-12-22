@@ -65,8 +65,8 @@ noncomputable def coveredEvaluationSpace [Fintype D] (Γ : Language D)
     {v | ∃ e : endomorphisms Γ, Covered Γ e ∧
       evaluationVector d label e.val = v}
 
-/-- The algebraic condition in Theorem 1.1. For the paper, `D` is nonempty and
-finite and `label` is injective; these are assumptions on the eventual theorem. -/
+/-- The span condition of Theorem 1.2. The theorem assumes a nonempty finite
+domain `D` and an injective rational labeling `label`. -/
 def SpanCondition [Fintype D] (Γ : Language D) (d : ℕ) (label : D → ℚ) : Prop :=
   evaluationVector d label id ∈ coveredEvaluationSpace Γ d label
 

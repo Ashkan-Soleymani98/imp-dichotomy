@@ -1,7 +1,7 @@
 import ImpDichotomy.Complexity.MachineHomogeneousTerms
 import ImpDichotomy.Complexity.MachineUnboundedEncoder
 
-/-! # The actual raw forward writer for Appendix E
+/-! # The actual raw forward writer for Supplement E
 
 This module constructs the entire numbered target and its binary word on
 all raw arrays. Its operational certificate has no source-validity or time

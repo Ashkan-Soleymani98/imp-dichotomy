@@ -1,7 +1,7 @@
 import ImpDichotomy.Algebra.Subalgebras
 import ImpDichotomy.Reconstruction.Indicators
 
-/-! # Appendix A.2: prefix-fork witnesses generate a Mal'tsev relation -/
+/-! # Generation by prefix forks in Mal'tsev relations (Supplement A.2) -/
 
 namespace ImpDichotomy.Algebra
 

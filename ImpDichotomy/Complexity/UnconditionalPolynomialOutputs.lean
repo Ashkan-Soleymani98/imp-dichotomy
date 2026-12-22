@@ -2,7 +2,7 @@ import ImpDichotomy.Complexity.TaylorCSPTractability
 import ImpDichotomy.Complexity.GroebnerCertificateOutputs
 
 /-!
-# The paper's output algorithms from the proved Taylor-CSP theorem
+# Theorem 1.5 on truncated Gröbner bases and membership certificates
 
 These are actual binary TM2 programs, for each fixed degree. The ideal
 versions use the original constraint-generated ideal, the Gröbner order is

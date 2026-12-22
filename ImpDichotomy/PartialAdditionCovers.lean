@@ -3,7 +3,7 @@ import ImpDichotomy.PartialAdditionEmbedding
 /-! # Covered maps in an injectively encoded partial-addition language
 
 The covering subgroup can properly contain the endomorphism image. This
-criterion therefore preserves the larger-cover distinction in Appendix D.
+criterion therefore preserves the larger-cover distinction in Supplement D.
 -/
 
 namespace ImpDichotomy.PartialAddition

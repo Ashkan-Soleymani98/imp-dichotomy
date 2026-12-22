@@ -3,7 +3,7 @@ import ImpDichotomy.Reduction.SingletonCore
 import ImpDichotomy.Complexity.NegativeDichotomy
 import Mathlib.Data.ZMod.Basic
 
-/-! # Pinned hardness and the literal partial-addition examples in Appendix C -/
+/-! # Pinned hardness and the literal partial-addition examples in Supplement C -/
 
 namespace ImpDichotomy.PartialAddition
 

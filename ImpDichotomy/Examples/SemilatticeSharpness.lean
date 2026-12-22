@@ -1,7 +1,7 @@
 import ImpDichotomy.Reconstruction.SemilatticeProjections
 import ImpDichotomy.Reconstruction.PolynomialCoordinates
 
-/-! # The Boolean sharpness examples of Appendix B.1, in every positive degree -/
+/-! # The Boolean sharpness examples of Supplement B.1, in every positive degree -/
 
 namespace ImpDichotomy.Examples.SemilatticeSharpness
 

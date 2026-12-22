@@ -1,7 +1,7 @@
 import ImpDichotomy.Algebra.Subalgebras
 import ImpDichotomy.Reconstruction.SemilatticeGenerators
 
-/-! # The elementary near-unanimity representation theorem in Appendix A.3 -/
+/-! # The elementary near-unanimity representation theorem in Supplement A.3 -/
 
 namespace ImpDichotomy.Algebra
 

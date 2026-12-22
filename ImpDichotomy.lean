@@ -628,6 +628,7 @@ import ImpDichotomy.Complexity.PrescribedThresholdClassification
 import ImpDichotomy.Complexity.AppendixExampleClassification
 import ImpDichotomy.Algebra.EdgeRepresentation
 import ImpDichotomy.Algebra.EdgeTaylor
+import ImpDichotomy.Examples.BooleanAnd
 import ImpDichotomy.Examples.ParitySharpness
 import ImpDichotomy.Complexity.MachinePrefixForkSampleTotal
 import ImpDichotomy.Complexity.MachineMaltsevGeneratorBasis

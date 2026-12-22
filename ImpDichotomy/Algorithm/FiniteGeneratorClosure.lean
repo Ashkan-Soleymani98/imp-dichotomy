@@ -1,7 +1,7 @@
 import ImpDichotomy.Algorithm.GeneratorClosure
 import ImpDichotomy.Algorithm.FiniteIndicatorIndices
 
-/-! # Actual finite indicator coordinates for Proposition A.1
+/-! # Finite indicator coordinates for Supplement A.1
 
 The retained points and rank loop are executable. The multilinear extension
 is derived from the already proved indicator extension. This file proves

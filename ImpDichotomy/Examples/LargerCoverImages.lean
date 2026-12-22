@@ -1,7 +1,7 @@
 import ImpDichotomy.Examples.LargerTaylorCover
 import ImpDichotomy.PartialAdditionClosure
 
-/-! # The thirteen maps and the seven Taylor images in Appendix D -/
+/-! # The thirteen maps and the seven Taylor images in Supplement D -/
 
 namespace ImpDichotomy.Examples.LargerTaylorCover
 

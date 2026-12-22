@@ -4,7 +4,7 @@ import ImpDichotomy.Complexity.NegativeDichotomy
 import ImpDichotomy.Complexity.AllSatisfiableCSP
 import Mathlib.Data.ZMod.Basic
 
-/-! # Appendix C.2: noninjective endomorphisms do not suffice -/
+/-! # Noninjective endomorphisms do not suffice (Supplement C.2) -/
 
 namespace ImpDichotomy.Examples.FourSquare
 

@@ -4,7 +4,7 @@ import ImpDichotomy.Algorithm.FiniteIndicatorIndices
 
 /-! # Projection samples generate the correct semilattice evaluation space
 
-These are the sampling and closure semantics of Corollary B.2. The finite
+These are the sampling and closure semantics of Supplement B.2. The finite
 choice theorem and cardinality bound do not assert a binary runtime.
 -/
 

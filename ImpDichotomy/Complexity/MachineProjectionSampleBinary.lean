@@ -7,7 +7,7 @@ import ImpDichotomy.Algorithm.ProjectionSampleCardinality
 The input polynomial is ignored by the pinned-CSP writer, while all original
 constraints and declared variables are retained. Failed or malformed queries
 produce no sample. The actual fixed-radius enumeration has the precise
-binomial count used in Appendices A.3 and B.2.
+binomial count used in Supplements A.3 and B.2.
 -/
 
 namespace ImpDichotomy.Complexity.ProjectionSampleBinaryMachine

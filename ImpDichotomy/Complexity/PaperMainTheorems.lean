@@ -4,8 +4,8 @@ import ImpDichotomy.Preprocessing.SpanCheck
 
 /-! # Unconditional degree-by-degree dichotomy and reconstruction outputs
 
-These endpoints assemble Theorem 1.1 on the original generated ideal.
-The finite-span test is executable; each positive output is an actual
+Theorem 1.2 classifies membership in the original generated ideal.
+The finite-span test is executable. Each positive output is a
 polynomial binary-time program, with the paper's binomial bound on actual
 spanning solutions. The negative branch uses the checked fixed-degree
 many-one reductions. No CSP theorem remains a hypothesis.
@@ -46,7 +46,7 @@ theorem coNPComplete_of_not_span (Γ : Language D) (d : ℕ) (enumeration : D≃
     CoNPComplete (BinaryInput.generatedMembershipLanguage Γ d label) :=
   NegativeDichotomy.spanFailure_generated_coNPComplete Γ d enumeration label hlabel hspan
 
-theorem theorem_1_1 (Γ : Language D) (d : ℕ) (enumeration : D≃Fin k)
+theorem theorem_1_2 (Γ : Language D) (d : ℕ) (enumeration : D≃Fin k)
     (label : D→ℚ) (hlabel : Function.Injective label) :
     (SpanCondition Γ d label ∧ InP (BinaryInput.generatedMembershipLanguage Γ d label) ∧
       PositiveOutputPrograms Γ d label) ∨
@@ -83,5 +83,8 @@ theorem theorem_1_3 (Γ : Language D) (d : ℕ) (enumeration : D≃Fin k)
   have hΓ := (NumberedSingletons.hasTaylor_language_iff Γ enumeration).mp ht
   have hs := spanCondition_of_hasTaylor Γ d label hΓ
   exact ⟨inP_of_span Γ d label hlabel hs,outputs_of_span Γ d label hlabel hs⟩
+
+-- Keep the original public name available to users of the first release.
+alias theorem_1_1 := theorem_1_2
 
 end ImpDichotomy.Complexity.PaperMainTheorems

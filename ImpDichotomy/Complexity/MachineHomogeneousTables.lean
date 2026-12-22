@@ -4,7 +4,7 @@ import ImpDichotomy.Complexity.MachineIndexShift
 import ImpDichotomy.Complexity.MachineUnboundedParser
 import ImpDichotomy.Complexity.MachineHomogeneousScaling
 
-/-! # Actual numbered table and ADD/NZ constraint writers for Appendix E -/
+/-! # Actual numbered table and ADD/NZ constraint writers for Supplement E -/
 
 namespace ImpDichotomy.Complexity.HomogeneousTableMachine
 

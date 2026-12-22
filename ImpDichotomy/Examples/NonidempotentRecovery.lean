@@ -2,7 +2,7 @@ import ImpDichotomy.Examples.BooleanPartialAddition
 import ImpDichotomy.Algebra.SingletonCovers
 import ImpDichotomy.HardnessWitness
 
-/-! # Appendix C.3: a minimizing recovering endomorphism need not be idempotent -/
+/-! # A nonidempotent minimizing endomorphism (Supplement C.3) -/
 
 namespace ImpDichotomy.Examples.ThreeRecovery
 

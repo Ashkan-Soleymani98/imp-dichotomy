@@ -1,7 +1,7 @@
 import ImpDichotomy.Complexity.HomogeneousForwardSoundness
 import ImpDichotomy.Complexity.HomogeneousForwardCompleteness
 
-/-! # The genuine binary forward reduction of Appendix E.1
+/-! # The genuine binary forward reduction of Supplement E.1
 
 The map writes actual finite rational CSP instances over the fixed language,
 using ADD for every rational scaling. Both semantic directions and an

@@ -94,7 +94,7 @@ theorem run_malformed (Γ : Language D) (domain : D≃Fin k) (t : (Fin (ell+1)�
   rw [run,InputValidationMachine.bitsCheck_eq,h]
   rfl
 
-/-- Unconditional Appendix A.3 sample construction, with the precise displayed
+/-- Unconditional Supplement A.3 sample construction, with the precise displayed
 projection-plus-fork bound and no supplied CSP or witness premise. -/
 theorem exists_sample_program [DecidableEq D] (Γ : Language D) (domain : D≃Fin k) (d : ℕ)
     (hell : 2≤ell) (t : (Fin (ell+1)→D)→D) (ht : IsEdgeOperation t) (hΓ : Preserves Γ t) :
@@ -114,7 +114,7 @@ theorem exists_sample_program [DecidableEq D] (Γ : Language D) (domain : D≃Fi
   exact ⟨G,hout,hG,generated_eq_of_edge_representation hell t ht q.instance.Solutions {φ | φ∈G}
     (polymorphism_preserves_solutions Γ t hΓ q.instance) hG hproj hforks,hcount⟩
 
-/-- The actual complete fixed-degree numerical basis program of Appendix A.3.
+/-- The actual complete fixed-degree numerical basis program of Supplement A.3.
 The returned points are original solutions, independent, spanning, and number
 at most choose(n+d,d). Empty carriers and zero variables remain included. -/
 theorem exists_basis_program [DecidableEq D] (Γ : Language D) (domain : D≃Fin k) (d : ℕ)

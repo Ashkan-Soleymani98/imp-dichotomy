@@ -2,7 +2,7 @@ import ImpDichotomy.Complexity.MachineProjectionGeneratorBases
 import ImpDichotomy.Complexity.TaylorCSPTractability
 import ImpDichotomy.Algebra.CommutativeTaylor
 
-/-! # Unconditional binary sampling and basis outputs for the appendix cases
+/-! # Unconditional binary sampling and basis outputs for the supplementary cases
 
 The original singleton-CSP source is instantiated by the checked Taylor-CSP
 compiler. The sampling and closure algorithms remain the actual programs

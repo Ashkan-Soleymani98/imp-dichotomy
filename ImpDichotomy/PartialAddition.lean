@@ -4,7 +4,7 @@ import Mathlib.GroupTheory.OrderOfElement
 /-!
 # Partial addition on finite subsets of an abelian group
 
-This develops Appendix C.1 using the paper's literal ternary relation,
+Supplement C.1 studies the ternary partial-addition relation
 with its original finite-domain Taylor definition. A cyclic operation
 decomposes along disjoint coordinate spikes; no additivity or subgroup
 closure is assumed in that decomposition.

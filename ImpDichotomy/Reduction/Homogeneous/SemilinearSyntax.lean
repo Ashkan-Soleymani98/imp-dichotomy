@@ -1,6 +1,6 @@
 import ImpDichotomy.Semantics
 
-/-! # Rational semilinear relations for Appendix E
+/-! # Rational semilinear relations for Supplement E
 
 These relations have the infinite carrier Q. Their formula syntax consists
 of finite Boolean combinations of rational affine equalities/inequalities;

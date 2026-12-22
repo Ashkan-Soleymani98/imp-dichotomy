@@ -1,7 +1,7 @@
 import ImpDichotomy.Algorithm.FiniteIndicatorIndices
 import Mathlib.Data.Fintype.Powerset
 
-/-! # The exact projection-sampling bound in Appendix A.3
+/-! # The exact projection-sampling bound in Supplement A.3
 
 There is one local assignment per subset and value assignment. Grouping by
 support cardinality gives the binomial sum, including the empty support and

@@ -1,7 +1,7 @@
 import ImpDichotomy.Reduction.Homogeneous.ScaledTables
 
 /-!
-# The fixed finite monomial-table palette of Appendix E
+# The fixed finite monomial-table palette of Supplement E
 
 A table records one common scale, positive powers of its distinct input
 positions, and an output containing exactly one scale factor.  The finite

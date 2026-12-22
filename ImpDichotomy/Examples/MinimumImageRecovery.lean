@@ -1,7 +1,7 @@
 import ImpDichotomy.Recovery
 import ImpDichotomy.Semantics
 
-/-! # Appendix C.3: minimum image size does not ensure recovery -/
+/-! # Minimum image size does not ensure recovery (Supplement C.3) -/
 
 namespace ImpDichotomy.Examples.MinimumImageRecovery
 

@@ -1,7 +1,7 @@
 import ImpDichotomy.Algebra.EdgeAuxiliaryTerms
 import ImpDichotomy.Algebra.EdgeGeneration
 
-/-! # Appendix A.3: the finite edge representation theorem
+/-! # The finite edge representation theorem (Supplement A.3)
 
 The actual auxiliary terms are constructed from the edge identities.
 Neither their existence nor the representation theorem is an assumption.

@@ -3,7 +3,7 @@ import ImpDichotomy.DegreeOneEvaluation
 import ImpDichotomy.Complexity.DegreeClassification
 import Mathlib.Data.ZMod.Basic
 
-/-! # Appendix C.4: a retraction can increase the degree of a query -/
+/-! # Retractions can increase query degree (Supplement C.4) -/
 
 namespace ImpDichotomy.Examples.RetractionDegree
 

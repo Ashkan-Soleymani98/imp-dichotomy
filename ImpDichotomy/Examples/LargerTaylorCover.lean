@@ -3,7 +3,7 @@ import ImpDichotomy.DegreeTwoEvaluation
 import ImpDichotomy.Complexity.DegreeClassification
 import Mathlib.Data.ZMod.Basic
 
-/-! # Appendix D: covers can be larger than endomorphism images -/
+/-! # Taylor covers larger than endomorphism images (Supplement D) -/
 
 namespace ImpDichotomy.Examples.LargerTaylorCover
 

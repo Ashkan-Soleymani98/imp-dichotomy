@@ -1,7 +1,7 @@
 import ImpDichotomy.Reconstruction.SemilatticeFeatures
 import ImpDichotomy.Reconstruction.Numerical
 
-/-! # Appendix B.1: semilattice reconstruction from d+1-coordinate projections -/
+/-! # Semilattice reconstruction from d+1-coordinate projections (Supplement B.1) -/
 
 namespace ImpDichotomy.Reconstruction.Semilattice
 

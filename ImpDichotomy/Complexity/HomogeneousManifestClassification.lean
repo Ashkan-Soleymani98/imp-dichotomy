@@ -2,9 +2,9 @@ import ImpDichotomy.Complexity.TaylorCSPTractability
 import ImpDichotomy.Complexity.HomogeneousManifestDichotomy
 import ImpDichotomy.Complexity.HomogeneousManifestEquivalence
 
-/-! # Appendix E with the proved finite CSP algorithm
+/-! # The finite CSP algorithm for Supplement E
 
-This is the paper's restricted, shared-scale rational table/circuit syntax.
+This supplement uses rational tables and circuits with a shared scale.
 The forward and inverse maps are the actual all-word polynomial binary
 programs, and the inverse has degree at most the original fixed `d`.
 No claim about unrestricted semilinear CSP instances is made here.

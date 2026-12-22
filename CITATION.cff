@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite this repository for the Lean development and the manuscript for the mathematical results. Include the Git commit you used."
+message: "Cite the manuscript for the mathematical results. For the Lean formalization, also cite the repository and the commit you checked."
 title: "Lean formalization of A Dichotomy Theorem for CSP-Based Ideal Membership"
 type: software
 license: Apache-2.0
@@ -13,13 +13,16 @@ keywords:
   - ideal membership
   - constraint satisfaction
   - computational complexity
-references:
-  - type: unpublished
-    title: "A Dichotomy Theorem for CSP-Based Ideal Membership"
-    authors:
-      - given-names: Ashkan
-        family-names: Soleymani
-      - given-names: Patrick
-        family-names: Jaillet
-      - given-names: Akbar
-        family-names: Rafiey
+preferred-citation:
+  type: unpublished
+  title: "A Dichotomy Theorem for CSP-Based Ideal Membership"
+  authors:
+    - given-names: Akbar
+      family-names: Rafiey
+    - given-names: Ashkan
+      family-names: Soleymani
+    - given-names: Patrick
+      family-names: Jaillet
+  year: 2026
+  month: 12
+  notes: "Manuscript"

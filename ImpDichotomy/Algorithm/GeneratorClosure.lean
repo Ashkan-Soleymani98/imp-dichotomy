@@ -5,7 +5,7 @@ import ImpDichotomy.Reconstruction.Absorption
 
 /-! # Closing a finite evaluation basis under a multilinear operation
 
-This is the algebraic core of paper Proposition A.1. Each round examines the
+This is the algebraic core of Supplement A.1. Each round examines the
 ordered operation tuples of the retained actual points and prunes the new
 span. The subspace operator is extensive, so finite rational dimension bounds
 the number of rounds independently of the size of the generated algebra.

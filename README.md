@@ -5,13 +5,13 @@
 [![Mathlib 4.24.0](https://img.shields.io/badge/Mathlib-4.24.0-315b7d)](lakefile.lean)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-42684d)](LICENSE)
 
-Lean 4 formalization of the paper by **Ashkan Soleymani, Patrick Jaillet, and Akbar Rafiey**.
+Lean 4 formalization of the December 2026 manuscript by **Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet**.
 
-[Main statements](MainResults.lean) · [Worked example](Example.lean) · [Paper-to-Lean index](RESULTS.md) · [Build instructions](#build-and-check) · [Axiom audit](Audit.lean)
+[Main statements](MainResults.lean) · [Worked example](Example.lean) · [Paper-to-Lean index](RESULTS.md) · [Build instructions](#build-and-check) · [Axiom audit](Audit.lean) · [Cite the paper](#citation-and-provenance)
 
 For a fixed finite constraint language $\Gamma$ on a finite rational domain $D$, and a fixed degree bound $d$, the input consists of a constraint instance and a rational polynomial of degree at most $d$. Does the polynomial vanish on every solution?
 
-[Theorem 1.1](ImpDichotomy/Complexity/PaperMainTheorems.lean#L49 "theorem_1_1") classifies this problem by a finite rational span test. An endomorphism is [covered](ImpDichotomy/SpanCriterion.lean#L51 "Covered") if its image lies in a Taylor subdomain. Write $\nu_d(e)$ for all monomials of degree at most $d$ evaluated at the tuple of values of $e$. The criterion is
+[Theorem 1.2](ImpDichotomy/Complexity/PaperMainTheorems.lean#L49 "theorem_1_2") classifies this problem by a finite rational span test. An endomorphism is [covered](ImpDichotomy/SpanCriterion.lean#L51 "Covered") if its image lies in a Taylor subdomain. Write $\nu_d(e)$ for the vector of all monomials of degree at most $d$ evaluated at the tuple of values of $e$. The criterion is
 
 ```math
 \nu_d(\mathrm{id}_D) \in \mathrm{span}_{\mathbb{Q}}
@@ -22,7 +22,7 @@ If the test succeeds, ideal membership is in P. The proof also gives algorithms 
 
 ## One language, two degree bounds
 
-[Example.lean](Example.lean) applies the dichotomy to the same ternary relation on the domain $`\{0,1,2\}`$ at two degrees. The relation contains the six triples $000,011,101,110,022,202$.
+The [supplementary worked example](Example.lean) applies Theorem 1.2 to the same ternary relation on the domain $`\{0,1,2\}`$ at two degrees. The relation contains the six triples $000,011,101,110,022,202$.
 
 | Degree bound | Why the classification changes | Result |
 | --- | --- | --- |
@@ -33,13 +33,15 @@ The coordinates of each map list its values at $0,1,2$ in order. See the [degree
 
 ## Reading the proofs
 
-Open [MainResults.lean](MainResults.lean) in the Lean editor. Use **Go to Definition** on a theorem name to inspect its hypotheses, conclusion, and proof. The [full index](RESULTS.md) follows the numbering of the manuscript used for this formalization, including the appendices.
+Open [MainResults.lean](MainResults.lean) in the Lean editor. Use **Go to Definition** on a theorem name to inspect its hypotheses, conclusion, and proof. The [full index](RESULTS.md) follows the paper's numbering and lists [supplementary results](RESULTS.md#supplementary-results) separately.
 
 | Start here | What the file establishes |
 | --- | --- |
 | [Span criterion](ImpDichotomy/SpanCriterion.lean#L70 "SpanCondition") · [finite test](ImpDichotomy/Preprocessing/SpanCheck.lean#L97 "spanConditionCheck") | The algebraic condition and its decidability |
-| [Theorems 1.1 and 1.3](ImpDichotomy/Complexity/PaperMainTheorems.lean#L49 "theorem_1_1") | The dichotomy and tractability under a Taylor polymorphism of the singleton expansion |
-| [Theorem 1.2](ImpDichotomy/Complexity/UnconditionalPolynomialOutputs.lean#L55 "generated_instance_basis_and_certificate") · [normal forms](ImpDichotomy/Complexity/GroebnerNormalFormOutputs.lean#L128 "exists_generated_basis_and_normalForm") | Truncated reduced Gröbner bases in graded lexicographic order, degree-bounded certificates, and normal forms |
+| [Example 1.1](ImpDichotomy/Examples/BooleanAnd.lean#L16 "example_1_1") | Boolean AND preserves the example relation and satisfies the Taylor identities |
+| [Theorem 1.2](ImpDichotomy/Complexity/PaperMainTheorems.lean#L49 "theorem_1_2") · [Theorem 1.3](ImpDichotomy/Complexity/PaperMainTheorems.lean#L79 "theorem_1_3") | The dichotomy and tractability under a Taylor polymorphism of the singleton expansion |
+| [Corollary 1.4](ImpDichotomy/Complexity/PaperDegreeThreshold.lean#L20 "classification") · [Theorem 6.1](ImpDichotomy/PrescribedThreshold.lean#L103 "threshold_eq") | Classification by the first degree where the span condition fails, and examples realizing every positive threshold |
+| [Theorem 1.5](ImpDichotomy/Complexity/UnconditionalPolynomialOutputs.lean#L55 "generated_instance_basis_and_certificate") · [Section 7](ImpDichotomy/Complexity/GroebnerNormalFormOutputs.lean#L128 "exists_generated_basis_and_normalForm") | Truncated reduced Gröbner bases in graded lexicographic order, degree-bounded certificates, and normal forms |
 | [Theorem 3.5](ImpDichotomy/Reconstruction/CyclicIdentities.lean#L91 "fin_cyclic_mem_indicatorSpan_iff_pairs") · [Proposition 3.6](ImpDichotomy/Examples/ParitySharpness.lean#L169 "proposition_3_6") | Reconstruction from projections onto at most $2d$ variables and sharpness of the bound |
 | [Barto–Kozik](ImpDichotomy/Algebra/TaylorCyclic.lean#L25 "exists_prime_cyclic_term") · [Bulatov–Zhuk](ImpDichotomy/Complexity/TaylorCSPTractability.lean#L51 "dichotomy") | The cyclic-term theorem and the finite CSP dichotomy, with the tractability proof following Zhuk's approach |
 
@@ -74,13 +76,17 @@ To inspect just the main theorem from another Lean file in this project, use
 ```lean
 import ImpDichotomy.Complexity.PaperMainTheorems
 
-#check ImpDichotomy.Complexity.PaperMainTheorems.theorem_1_1
-#print axioms ImpDichotomy.Complexity.PaperMainTheorems.theorem_1_1
+#check ImpDichotomy.Complexity.PaperMainTheorems.theorem_1_2
+#print axioms ImpDichotomy.Complexity.PaperMainTheorems.theorem_1_2
 ```
 
 ## Citation and provenance
 
-For the mathematical results, cite Ashkan Soleymani, Patrick Jaillet, and Akbar Rafiey, *A Dichotomy Theorem for CSP-Based Ideal Membership*. For the Lean development, use [CITATION.cff](CITATION.cff) and include the commit you checked.
+**Paper** · Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet. *A Dichotomy Theorem for CSP-Based Ideal Membership*. December 2026 manuscript. [BibTeX](paper.bib)
+
+**Lean formalization** · Ashkan Soleymani. *Lean formalization of A Dichotomy Theorem for CSP-Based Ideal Membership*. [Source repository](https://github.com/Ashkan-Soleymani98/imp-dichotomy). Include the commit you checked.
+
+[CITATION.cff](CITATION.cff) records the software authorship and sets the manuscript as the preferred citation for GitHub's **Cite this repository** button.
 
 The Lean formalization was developed with substantial assistance from OpenAI Codex. Lean checks the formal statements and their proofs. The [paper-to-Lean index](RESULTS.md) is provided so readers can compare those statements with the manuscript.
 

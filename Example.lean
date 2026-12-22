@@ -4,8 +4,8 @@ import ImpDichotomy.Examples.RetractionDegree
 /-!
 # One constraint language, two complexity classes
 
-Run `lake env lean Example.lean` after `lake build`. The language from
-Appendix C.4 has domain {0, 1, 2} and one ternary relation, consisting
+Run `lake env lean Example.lean` after `lake build`. This supplementary
+example (C.4) has domain {0, 1, 2} and one ternary relation, consisting
 of the triples 000, 011, 101, 110, 022, and 202. We keep this relation
 and the rational labels fixed and change only the degree bound.
 -/
@@ -34,7 +34,7 @@ theorem degree_one :
   ⟨inP_of_span language 1 label label_injective spanCondition_one,
     outputs_of_span language 1 label label_injective spanCondition_one⟩
 
-/-- The same test now selects the coNP-complete branch of Theorem 1.1. -/
+/-- The same test now selects the coNP-complete branch of Theorem 1.2. -/
 theorem degree_two :
     CoNPComplete (BinaryInput.generatedMembershipLanguage language 2 label) :=
   coNPComplete_of_not_span language 2 (Equiv.refl (Fin 3)) label label_injective

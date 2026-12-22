@@ -1,7 +1,7 @@
 import ImpDichotomy.Complexity.UnconditionalPolynomialOutputs
 
 /-!
-# Theorem 1.2: the original-ideal truncated Gröbner output classification
+# Corollary 7.2 on computing truncated Gröbner bases for CSP ideals
 
 The positive program uses the proved finite Taylor-CSP solver. The hard
 direction uses the actual all-word coNP reduction and implies literal

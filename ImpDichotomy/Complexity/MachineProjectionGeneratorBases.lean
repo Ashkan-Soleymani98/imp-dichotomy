@@ -3,7 +3,7 @@ import ImpDichotomy.Complexity.MachineNumericalGeneratorClosure
 import ImpDichotomy.Algorithm.StructuredGeneratorBases
 
 /-!
-# Actual Appendix A.3 near-unanimity and Appendix B.2 basis programs
+# Near-unanimity and semilattice basis programs (Supplements A.3 and B.2)
 
 The program computes its full solution samples by real pinned-CSP calls,
 then executes the checked indicator closure and rational numerical pruning.
