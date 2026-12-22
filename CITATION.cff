@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite this repository for the Lean development and the manuscript for the mathematical results. Include the Git commit you used."
+title: "Lean formalization of A Dichotomy Theorem for CSP-Based Ideal Membership"
+type: software
+authors:
+  - given-names: Ashkan
+    family-names: Soleymani
+repository-code: "https://github.com/Ashkan-Soleymani98/imp-dichotomy"
+keywords:
+  - Lean 4
+  - formal verification
+  - ideal membership
+  - constraint satisfaction
+  - computational complexity
+references:
+  - type: unpublished
+    title: "A Dichotomy Theorem for CSP-Based Ideal Membership"
+    authors:
+      - given-names: Ashkan
+        family-names: Soleymani
+      - given-names: Patrick
+        family-names: Jaillet
+      - given-names: Akbar
+        family-names: Rafiey

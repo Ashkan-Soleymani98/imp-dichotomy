@@ -1,0 +1,38 @@
+name: Lean
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Build and audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the root import covers the library
+        run: python3 scripts/check_imports.py
+      - name: Build on the pinned toolchain
+        uses: leanprover/lean-action@v1
+        with:
+          auto-config: "false"
+          build: "true"
+          use-mathlib-cache: "true"
+          # Avoid a second archive of the entire multi-gigabyte .lake directory.
+          use-github-cache: "false"
+      - name: Audit transitive axiom dependencies
+        run: lake env lean Audit.lean
+      - name: Check the paper entry points
+        run: lake env lean MainResults.lean

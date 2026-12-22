@@ -1,0 +1,6 @@
+.lake/
+.tools/
+.cache/
+.DS_Store
+/FORMALIZATION.md
+*.log
