@@ -24,7 +24,7 @@ If so, ideal membership is in P. The algorithms also compute bases for the evalu
 
 If the condition fails, ideal membership is coNP-complete under polynomial-time many-one reductions that preserve the degree bound. Both conclusions hold without assuming P ≠ NP.
 
-## One language, two degree bounds
+## A hardness threshold at degree two
 
 In the [supplementary worked example](Example.lean), raising the degree bound from one to two changes the outcome of the span test. The language has just one ternary relation on $`\{0,1,2\}`$. Its six allowed triples are $000,011,101,110,022,202$.
 
