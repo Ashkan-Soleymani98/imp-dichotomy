@@ -88,15 +88,13 @@ On pushes and pull requests, the [GitHub workflow](.github/workflows/lean.yml) r
 
 ## Citation and provenance
 
-[CITATION.cff](CITATION.cff) records the software author and names the paper as the preferred citation. GitHub uses this entry for **Cite this repository**.
+> Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet. *A Dichotomy Theorem for CSP-Based Ideal Membership*. December 2026 manuscript.
 
-> Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet. *A Dichotomy Theorem for CSP-Based Ideal Membership*. December 2026 manuscript. [BibTeX](paper.bib)
+[BibTeX](paper.bib) · [CITATION.cff](CITATION.cff)
 
-If you use the Lean proofs, also cite the formalization and include the commit you checked.
+If you use the Lean proofs, please also cite [this repository](https://github.com/Ashkan-Soleymani98/imp-dichotomy) and include the commit hash so readers can check the same version.
 
-> Ashkan Soleymani. *Lean formalization of A Dichotomy Theorem for CSP-Based Ideal Membership*. [Source repository](https://github.com/Ashkan-Soleymani98/imp-dichotomy).
-
-Ashkan Soleymani developed the formalization with substantial assistance from OpenAI Codex. Use the [paper-to-Lean index](RESULTS.md) to compare the statements and proofs checked by Lean with the manuscript.
+The [paper-to-Lean index](RESULTS.md) links each numbered result to its Lean proof. The formalization was developed with substantial assistance from OpenAI Codex.
 
 ## License
 
