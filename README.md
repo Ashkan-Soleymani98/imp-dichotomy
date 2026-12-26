@@ -1,11 +1,12 @@
 # A Dichotomy Theorem for CSP-Based Ideal Membership
 
+[![arXiv:2612.40016](https://img.shields.io/badge/arXiv-2612.40016-b31b1b)](https://arxiv.org/abs/2612.40016)
 [![Lean](https://github.com/Ashkan-Soleymani98/imp-dichotomy/actions/workflows/lean.yml/badge.svg)](https://github.com/Ashkan-Soleymani98/imp-dichotomy/actions/workflows/lean.yml)
 [![Lean 4.24.0](https://img.shields.io/badge/Lean-4.24.0-315b7d)](lean-toolchain)
 [![Mathlib 4.24.0](https://img.shields.io/badge/Mathlib-4.24.0-315b7d)](lakefile.lean)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-42684d)](LICENSE)
 
-This is a Lean 4 formalization of the December 2026 manuscript by Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet.
+This is a Lean 4 formalization of the [paper](https://arxiv.org/abs/2612.40016) by Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet.
 
 [Main statements](MainResults.lean) · [Worked example](Example.lean) · [Paper-to-Lean index](RESULTS.md) · [Build instructions](#build-and-check) · [Axiom audit](Audit.lean) · [Cite the paper](#citation-and-provenance)
 
@@ -88,13 +89,13 @@ On pushes and pull requests, the [GitHub workflow](.github/workflows/lean.yml) r
 
 ## Citation and provenance
 
-> Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet. *A Dichotomy Theorem for CSP-Based Ideal Membership*. December 2026 manuscript.
+> Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet. *A Dichotomy Theorem for CSP-Based Ideal Membership*. [arXiv:2612.40016](https://arxiv.org/abs/2612.40016) [cs.CC], 2026.
 
-[BibTeX](paper.bib) · [CITATION.cff](CITATION.cff)
+[PDF](https://arxiv.org/pdf/2612.40016) · [DOI](https://doi.org/10.48550/arXiv.2612.40016) · [BibTeX](paper.bib) · [LaTeX `\bibitem`](paper-bibitem.tex) · [CITATION.cff](CITATION.cff)
 
 If you use the Lean proofs, please also cite [this repository](https://github.com/Ashkan-Soleymani98/imp-dichotomy) and include the commit hash so readers can check the same version.
 
-The [paper-to-Lean index](RESULTS.md) links each numbered result to its Lean proof. The formalization was developed with substantial assistance from OpenAI Codex.
+The [paper-to-Lean index](RESULTS.md) links each numbered result to its page in [arXiv v1](https://arxiv.org/pdf/2612.40016v1) and its Lean proof. The formalization was developed with substantial assistance from OpenAI Codex.
 
 ## License
 

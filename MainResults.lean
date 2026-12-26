@@ -3,7 +3,8 @@ import ImpDichotomy
 /-!
 # A Dichotomy Theorem for CSP-Based Ideal Membership
 
-Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet (December 2026 manuscript).
+Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet (2026).
+Page references follow [arXiv:2612.40016v1](https://arxiv.org/pdf/2612.40016v1).
 
 Open this file in the Lean editor and use “Go to Definition” on any name
 below. Run `lake env lean MainResults.lean` to display the statements and
@@ -27,7 +28,7 @@ open ImpDichotomy ImpDichotomy.Complexity
 #check PaperDegreeThreshold.finite_bound_of_no_singleton_taylor
 #check PrescribedThreshold.threshold_eq
 
--- Theorem 1.5 (p. 6) and Section 7. Truncated bases, certificates and normal forms.
+-- Theorem 1.5 (p. 7) and Section 7. Truncated bases, certificates and normal forms.
 #check UnconditionalPolynomialOutputs.generated_instance_basis_and_certificate
 #check GroebnerNormalFormOutputs.exists_generated_basis_and_normalForm
 #check TruncatedGroebnerClassification.generated_instance_output_dichotomy

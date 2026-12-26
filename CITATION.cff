@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the manuscript for the mathematical results. For the Lean formalization, also cite the repository and the commit you checked."
+message: "Cite arXiv:2612.40016 for the mathematical results. For the Lean formalization, also cite the repository and the commit you checked."
 title: "Lean formalization of A Dichotomy Theorem for CSP-Based Ideal Membership"
 type: software
 license: Apache-2.0
@@ -14,7 +14,8 @@ keywords:
   - constraint satisfaction
   - computational complexity
 preferred-citation:
-  type: unpublished
+  type: generic
+  status: preprint
   title: "A Dichotomy Theorem for CSP-Based Ideal Membership"
   authors:
     - given-names: Akbar
@@ -25,4 +26,7 @@ preferred-citation:
       family-names: Jaillet
   year: 2026
   month: 12
-  notes: "Manuscript"
+  date-published: "2026-12-23"
+  doi: "10.48550/arXiv.2612.40016"
+  url: "https://arxiv.org/abs/2612.40016"
+  notes: "arXiv:2612.40016 [cs.CC]"
