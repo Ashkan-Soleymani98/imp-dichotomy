@@ -91,7 +91,7 @@ On pushes and pull requests, the [GitHub workflow](.github/workflows/lean.yml) r
 
 > Akbar Rafiey, Ashkan Soleymani, and Patrick Jaillet. *A Dichotomy Theorem for CSP-Based Ideal Membership*. [arXiv:2612.40016](https://arxiv.org/abs/2612.40016) [cs.CC], 2026.
 
-[PDF](https://arxiv.org/pdf/2612.40016) · [DOI](https://doi.org/10.48550/arXiv.2612.40016) · [BibTeX](paper.bib) · [LaTeX `\bibitem`](paper-bibitem.tex) · [CITATION.cff](CITATION.cff)
+[PDF](https://arxiv.org/pdf/2612.40016) · [BibTeX](paper.bib) · [CITATION.cff](CITATION.cff)
 
 If you use the Lean proofs, please also cite [this repository](https://github.com/Ashkan-Soleymani98/imp-dichotomy) and include the commit hash so readers can check the same version.
 
